@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF Merger Website</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <script src="https://unpkg.com/pdf-lib@1.17.1"></script>
+</head>
+
+<body>
+    <header>
+        <h1>PDF Merger</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Select PDF Files to Merge</h2>
+            <input type="file" id="file-input" multiple accept=".pdf">
+            <div id="file-list" class="file-list"></div>
+        </section>
+        <section>
+            <h2>Select Pages to Merge</h2>
+            <div id="page-selections"></div>
+        </section>
+        <button id="merge-button">Merge PDFs</button>
+        <section id="download-section" style="display:none;">
+            <h2>Download Merged PDF</h2>
+            <a id="download-link" href="#" download="merged.pdf">Download</a>
+        </section>
+    </main>
+    <footer>
+        <p>Created by Vishwajeet Kumar</p>
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/vishwajeet-kumar-vk17/" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-linkedin"></i> LinkedIn
+            </a>
+            <a href="https://github.com/Vishwajeetkumar17" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-github"></i> GitHub
+            </a>
+        </div>
+    </footer>
+    <script src="https://unpkg.com/pdf-lib@1.17.1"></script>
+    <script src="scripts/merger.js"></script>
+</body>
+
+</html>

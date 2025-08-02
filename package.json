@@ -1,0 +1,15 @@
+{
+  "name": "pdf-merger-website",
+  "version": "1.0.0",
+  "description": "A website for merging PDF files with custom page selection.",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "live-server src",
+    "build": "echo 'Build step not defined'"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1"
+  },
+  "author": "Your Name",
+  "license": "MIT"
+}
